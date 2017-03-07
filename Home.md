@@ -60,7 +60,7 @@ Audio & Sound Effects	14
 
 Technical Specialization Requirements	15
 
-Physics	15
+Physics	15  
      Our physics system consists mainly of two main physics interactions, collisions and movement in a space.  Our ship only moves up and down inside of its 5 assigned possible locations, the 5 lanes inside the game, instead of having a free range of movement.  The movement inside the game will happen on a 1-to-1 ratio with key presses on the controller.  The ship moves one space in the direction indicated by the last input directional key.  Other movement inside the game consists of projectiles from the ship and the other objects moving towards the ship inside the lanes (enemies, debris, portals).  These objects move in a straight line along the path of the lane at a set speed until they collide with another object or pass off the screen.  The projectiles move from away from the ship until they collide with either an enemy or debris and will be destroyed upon collision.  Enemies and Debris move toward the ship and are destroyed after colliding with enough projectiles or when they hit the player's ship.  Any object in the game that moves beyond the bounds of the screen is also destroyed.
 
 Lighting Models	15
