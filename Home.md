@@ -66,6 +66,7 @@ Physics	15
 Lighting Models	15
 
 Art Style	15
+         This game is based on the classic arcacde, 8-bit art style. Since this game has a simple concept like many of the arcade games of the 1970s and 80s, it only makes sense to follow their style. Games like Space Invaders, Galaga, ect. had a simplistic art style that got the idea across of what they were trying to portray. Even though games have come a long way in terms of art. This art style gives a sense of nostalgia that people realy enjoy. Certain newer games like Undertale have done this to tremendous success. The player's ship, enemies, asteroids, and wormholes will all be colorful pixles that portray exactly what they are. As the great architect Mies van der Rohe put it, "Less is more".
 
 Design Development Structure	17
 
