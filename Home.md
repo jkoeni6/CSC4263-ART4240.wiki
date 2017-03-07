@@ -1,4 +1,8 @@
-Welcome to the CSC4263-ART4240 wiki!
+Core Gameplay Document
+
+for
+
+Project Name: Infinity
 
 The Core Gameplay Document	3
 
