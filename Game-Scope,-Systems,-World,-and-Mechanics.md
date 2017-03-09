@@ -4,7 +4,8 @@ Game Scope Overview
 
 Game Systems 
 
-![alt text](https://raw.githubusercontent.com/jkoeni6/CSC4263-ART4240/master/UIMockUp.png "UI Mockup") 
+![alt text](https://raw.githubusercontent.com/jkoeni6/CSC4263-ART4240/master/UIMockUp.png "UI Mockup")  
+Our UI consists of a very simple overlay on top of the running game. The player will see the ship on the far left of the screen (in the normal state of the game i.e. not in a wormhole state), while the other objects will start on the far right of the screen and move left. The player will see the 5 lanes that the ship can move in and out of displayed by faint markings along the play screen.  In the bottom right of the screen the player's lives will be displayed as non-interact-able images of the player's ship. The wormholes in the game are presented in different colors, each color representing a specific modification to the game that the wormhole will make if used by colliding with it. 
 
 Game World
 
