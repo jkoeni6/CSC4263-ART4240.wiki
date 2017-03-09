@@ -1,11 +1,11 @@
-Core Gameplay Document
+### Core Gameplay Document
 
-for
+## for
 
-Project Name: Infinity ∞
+### Project Name: Infinity ∞
 
 
-Game Design Summary	
+## Game Design Summary	
 
 Our mission as a project team is to create a nuanced, gameplay-driven space shoot 'em up arcade game. We will create a video game in which aesthetic frames a gripping gameplay experience.  The player will encounter, learn, and master the destruction of repeated patterns of alien invaders.  We chose _Infinity_ for development because of this opportunity to execute a high-level design goal.  We seek to create a repetitive yet challenging enemy grouping pattern system that can be conquered through dynamic emergent behaviors. In order to define the world and gameplay of _Infinity_ the design team split development into four key phases.
 
@@ -16,9 +16,9 @@ The following three phases--coding and gameplay formulation, music composition, 
 The following chart depicts design workflow and project timeline:
 
 
-Design Development Structure	
+## Design Development Structure	
 
-Game Design Pipeline
+# Game Design Pipeline
 
 Music composition and foley utilize the Studio 1 design and composition tool.  The art team employs Medibang Paint, Photoshop, and Illustrator design tools.  The gameplay engineers build _Infinity_ using Unity 5.5.1 and C# scripting in Microsoft Visual Studio Version 14. 
 
