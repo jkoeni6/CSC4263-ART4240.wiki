@@ -1,6 +1,4 @@
-Game Overview and Business Context	
-
-Gameplay Features	
+Game Overview and Business Context		
 
 Franchise Targets	
 
