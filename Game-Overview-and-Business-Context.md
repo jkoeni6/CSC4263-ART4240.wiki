@@ -30,6 +30,6 @@ Competitive Analysis of _Infinity_ can be subdivided into two subsections: histo
 
 Historical competitors include many games from which the design team drew inspiration.  Some titles include _Space Invaders_ and _Galaga_.
 
-Contemporary competitors include the popular App Store game _Xenoraid_.The game was released in September 2016. _Xenoraid_'s gameplay mirrors _Asteroids_' gameplay, but the design company, 10tons, has received recent approval from genre enthusiasts. 
+Contemporary competitors include the popular App Store game _Xenoraid_.The game was released in September 2016. _Xenoraid_'s gameplay mirrors _Asteroids_' gameplay unlike _Infinity_, but the design company, 10tons, has received recent approval from genre enthusiasts. 
 
  ![alt text](https://raw.githubusercontent.com/jkoeni6/CSC4263-ART4240/master/Xenoraid.png "Xenoraid")
