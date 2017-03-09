@@ -20,27 +20,8 @@ The following chart depicts design workflow and project timeline:
 
 
 
-Game Concept Overview	5
 
-Design Goal Prioritization	5
 
-Game Overview and Business Context	6
-
-Gameplay Features	6
-
-Franchise Targets	6
-
-Target Hardware / Platform	6
-
-Target Genre	6
-
-Target Age Rating	6
-
-Target Audience	6
-
-Competitive Analysis	7
-
-License & IP Usage	7
 
 Game Scope	8
 
