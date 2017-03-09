@@ -15,6 +15,7 @@ The following three phases--coding and gameplay formulation, music composition, 
 
 The following chart depicts design workflow and project timeline:
 
+![alt text](https://raw.githubusercontent.com/jkoeni6/CSC4263-ART4240/master/DesignFlowDescription.png "Game Design Flowchart")
 
 ## Design Development Structure	
 
