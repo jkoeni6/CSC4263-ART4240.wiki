@@ -20,4 +20,8 @@ Design Development Structure
 
 Game Design Pipeline
 
+Music composition and foley utilize the Studio 1 design and composition tool.  The art team employs Medibang Paint, Photoshop, and Illustrator design tools.  The gameplay engineers build _Infinity_ using Unity 5.5.1 and C# scripting in Microsoft Visual Studio Version 14. 
+
+The design pipeline structure is as follows:
+
 ![alt text](https://raw.githubusercontent.com/jkoeni6/CSC4263-ART4240/master/DesignPipeline.png "Game Design Pipeline")
