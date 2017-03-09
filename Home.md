@@ -23,27 +23,7 @@ The following chart depicts design workflow and project timeline:
 
 
 
-Game Scope	8
 
-Game Scope Overview	8
-
-Game Systems	9
-
-Game World	9
-          The "world" this game takes place, is in space. The player is a spaceship that has to navigate through space for as long as possible without being destroyed. Within this space there are certain obstacles that need to be avoided or destroyed. The player has to navigate around or shoot through asteroids. Enemey ships also apear trying to shoot at the player. The player must avoid the enemy fire, while shooting them to earn points. In the world of this game, there will also be different wormholes, the player can choose to enter or avoid. These worm holes are color coordinated to alter the game in some form or another.
-
-Gameplay & Mechanics	11
-
-Tutorial System / Training	12
-
-Camera System	12
-
-Enemies / Combat	12
-
-Story & Narrative	12
-
-Audio & Sound Effects	14
-    The audio and sound effects of the game are an arcade style. The audio is inspired by some very classic space arcade games such as Galaga and Space Invaders. There are two elements of the audio. The background music which will be constant throughout the game, and the sound effects which will occur with the different transformations and user interactions. There is a specific sound effect for each specific game event, such as the destruction of the different ships, destruction of asteroids, as well as entering worm-holes.
 
 Technical Specialization Requirements	15
 
