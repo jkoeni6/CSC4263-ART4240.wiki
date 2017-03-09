@@ -4,15 +4,9 @@ for
 
 Project Name: Infinity ∞
 
-The Core Gameplay Document	3
+The Core Gameplay Document	
 
-Document History	3
-
-Contact Information summary	3
-
-Version Control History	3
-
-Game Design Summary	4
+Game Design Summary	
 
 Our mission as a project team is to create a nuanced, gameplay-driven space shoot 'em up arcade game. We will create a video game in which aesthetic frames a gripping gameplay experience.  The player will encounter, learn, and master the destruction of repeated patterns of alien invaders.  We chose _Infinity_ for development because of this opportunity to execute a high-level design goal.  We seek to create a repetitive yet challenging enemy grouping pattern system that can be conquered through dynamic emergent behaviors. In order to define the world and gameplay of _Infinity_ the design team split development into four key phases.
 
@@ -24,7 +18,7 @@ The following chart depicts design workflow and project timeline:
 
 
 
-Project Background	4
+
 
 Game Concept Overview	5
 
