@@ -19,3 +19,4 @@ The following chart depicts design workflow and project timeline:
 Design Development Structure	
 
 Game Design Pipeline
+
