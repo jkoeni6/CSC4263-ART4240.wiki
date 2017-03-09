@@ -4,7 +4,6 @@ for
 
 Project Name: Infinity ∞
 
-The Core Gameplay Document	
 
 Game Design Summary	
 
@@ -17,17 +16,6 @@ The following three phases--coding and gameplay formulation, music composition, 
 The following chart depicts design workflow and project timeline:
 
 
-
-
-
-
-
-
-
-
-
-
-
-Design Development Structure	17
+Design Development Structure	
 
 Game Design Pipeline
