@@ -20,3 +20,4 @@ Design Development Structure
 
 Game Design Pipeline
 
+![alt text](https://raw.githubusercontent.com/jkoeni6/CSC4263-ART4240/master/DesignPipeline.png "Game Design Pipeline")
