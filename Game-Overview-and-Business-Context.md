@@ -20,7 +20,7 @@ _Infinity_ will expect to receive a E Rating from the 2017 ESRB rating scale.
 
 The game’s target audience is a casual arcade enthusiast player base. Space shoot 'em up games have been in existence since 1962.  The genre received popularity in 1978 because of Tomohiro Nishikado's Space Invaders. 
 
-![alt text](https://raw.githubusercontent.com/jkoeni6/CSC4263-ART4240/master/SpaceInvaders.jpg "Space Invaders")
+![alt text](https://raw.githubusercontent.com/jkoeni6/CSC4263-ART4240/master/SpaceInvaderz.png "Space Invaders")
 
 _Infinity_ stands apart from other in that it adds a dynamic warp zone core gameplay functionality. Our project design priorities heavily weigh strong repetitive gameplay sequences which complement the niche genre norms.
 
