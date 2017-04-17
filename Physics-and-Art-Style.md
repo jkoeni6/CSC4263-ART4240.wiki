@@ -4,8 +4,8 @@ Our physics system consists mainly of two main physics interactions, collisions 
 
 ## Art Style
 
-This game is based on the classic arcacde, 8-bit art style. Since this game has a simple concept like many of the arcade games of the 1970s and 80s, it only makes sense to follow their style. Games like Space Invaders, Galaga, ect. had a simplistic art style that got the idea across of what they were trying to portray. Even though games have come a long way in terms of art. This art style gives a sense of nostalgia that people realy enjoy. Certain newer games like Undertale have done this to tremendous success. The player's ship, enemies, asteroids, and wormholes will all be colorful pixles that portray exactly what they are. As the great architect Mies van der Rohe put it, "Less is more".
-Here is some concept art of the sprites used.
+This game is based on the classic arcacde, 8-bit art style. Since this game has a simple game prerogative similar to many of the arcade games of the 1970s and 80s, _Infinity_ follows conventional space shoot-em up genre style. Games like _Space Invaders_ and _Galaga_ had a simplistic art style characterized by the limited design tools of the time. Recognizing the resolution and clarity offered by contemporary asset generating tools, the project team understands a classic art style gives a sense of nostalgia that our target audience. We deliberately implement lower resolution assets to cater to retro gamers. Certain newer games like _Undertale_ implemented lower resolution assets to tremendous success. The player's ship, enemies, asteroids, and wormholes are generated with a colorful pixelart palette with realistic proportion. 
+Displayed are concept art sprites:
 
 ![Early Enemy Concept Art](https://github.com/jkoeni6/CSC4263-ART4240/blob/master/Enemy-2%20concept.png)
 ![Early Player Concept Art](https://github.com/jkoeni6/CSC4263-ART4240/blob/master/Ship%20concept.png)
