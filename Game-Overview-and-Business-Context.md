@@ -2,7 +2,7 @@
 
 ## Franchise Targets	
 
-_Infinity_ is a standalone title and is subject to change.  Earlier title choices were avoided due to possible copyright and IP violations.
+_Infinity_ is a standalone title.  Earlier title choices were avoided due to possible copyright and IP violations.
 
 ## Target Hardware / Platform	
 
@@ -10,7 +10,7 @@ Our target platform is primarily PC and Mac.  _Infinity_ is set to be exported f
 
 ## Target Genre	
 
-_Infinity_  is a space shoot 'em up video game including repetitive enemy grouping mechanics and introduces warp zones which affect gameplay. 
+_Infinity_  is a space shoot-em up video game including repetitive enemy grouping mechanics and introduces warp zones which affect gameplay. 
 
 ## Target Age Rating	
 
